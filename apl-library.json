@@ -1,20 +1,20 @@
 {
-  "name": "pyathenajdbc",
-  "package": "pyathenajdbc",
-  "version": "1.0.0",
-  "title": "مكتبة pyathenajdbc — مكتبة pyathenajdbc للغة APL للغة APL",
-  "description": "مكتبة pyathenajdbc للغة APL. كلمات عربية للغة APL تلف حزمة pyathenajdbc.",
-  "entry": "pyathenajdbc_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyathenajdbc"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyathenajdbc"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyathenajdbc"
+ "name": "pyathenajdbc",
+ "package": "pyathenajdbc",
+ "version": "1.0.0",
+ "title": "مكتبة pyathenajdbc للغة APL",
+ "description": "مكتبة pyathenajdbc للغة APL. كلمات عربية للغة APL تلف حزمة pyathenajdbc.",
+ "entry": "pyathenajdbc_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyathenajdbc"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyathenajdbc"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyathenajdbc"
 }
