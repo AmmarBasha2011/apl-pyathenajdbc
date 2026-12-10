@@ -3,7 +3,7 @@
  "package": "pyathenajdbc",
  "version": "1.0.0",
  "title": "مكتبة pyathenajdbc للغة APL",
- "description": "مكتبة pyathenajdbc للغة APL. كلمات عربية للغة APL تلف حزمة pyathenajdbc.",
+ "description": "الاستعلام من Athena عبر JDBC بأسماء عربية: المؤشّرات والتحويل والأخطاء.",
  "entry": "pyathenajdbc_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
